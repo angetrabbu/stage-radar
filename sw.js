@@ -1,5 +1,5 @@
 /* Stage Radar — service worker: uso offline e notifiche push. */
-const CACHE = 'stage-radar-v2';
+const CACHE = 'stage-radar-v3';
 // Solo il guscio con nomi fissi: i file dell'app hanno nomi con hash e vengono messi in cache al primo uso.
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/badge-96.png'];
 
